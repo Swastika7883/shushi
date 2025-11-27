@@ -1,0 +1,8 @@
+@import url("sections/header.css");
+@import url("sections/hero.css");
+
+
+
+:root{
+    --primary-red : rgb(69, 10, 10);
+}
